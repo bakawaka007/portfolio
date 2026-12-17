@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Kontakt | Bakir Šiljak</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="vrh">
+        <strong>Bakir Šiljak</strong>
+        <nav>
+            <a href="index.html" class="link">Početna</a>
+            <a href="biljeske.html" class="link">Bilješke</a>
+            <a href="kontakt.html" class="link aktivna" aria-current="page">Kontakt</a>
+        </nav>
+    </header>
+
+    <main>
+        <h1>Kontakt</h1>
+        <p>Ova forma služi za vježbu. Preglednik provjerava podatke, a poruka se ne šalje.</p>
+
+        <form action="kontakt.html#provjera" method="get">
+            <fieldset>
+                <legend>Podaci za kontakt</legend>
+
+                <label for="ime">Ime i prezime *</label>
+                <input type="text" id="ime" required>
+
+                <label for="email">E-mail *</label>
+                <input type="email" id="email" required>
+
+                <label for="tema">Tema</label>
+                <select id="tema">
+                    <option value="">Odaberi temu</option>
+                    <option>Web programiranje</option>
+                    <option>Python</option>
+                    <option>Ostalo</option>
+                </select>
+
+                <label for="datum">Datum razgovora *</label>
+                <input type="date" id="datum" required>
+
+                <label for="poruka">Poruka *</label>
+                <textarea id="poruka" rows="4" required></textarea>
+
+                <button class="dugme" type="submit">Pošalji</button>
+            </fieldset>
+        </form>
+        <p id="provjera">
+            ✅ Podaci su uspješno uneseni!
+            <a href="kontakt.html">Novi unos</a>
+        </p>
+
+        <h2 id="karta">Sarajevo</h2>
+        <iframe title="Karta centra Sarajeva"
+            src="https://www.google.com/maps?q=Sarajevo%2C%20Bosnia%20and%20Herzegovina&amp;z=13&amp;hl=bs&amp;output=embed"></iframe>
+        <a href="https://www.google.com/maps/search/?api=1&amp;query=Sarajevo%2C%20Bosnia%20and%20Herzegovina">Otvori veću kartu</a>
+    </main>
+
+    <footer>
+        <p>© 2026 Bakir Šiljak</p>
+        <a href="#vrh">Na vrh</a>
+        <a href="kontakt.html">Kontakt</a>
+        <p class="izvor">
+            Izvor ilustracija je <a href="https://www.svgrepo.com/collection/twemoji-emojis/">SVG Repo</a>
+            · Twemoji (Twitter i saradnici) · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+        </p>
+    </footer>
+</body>
+</html>

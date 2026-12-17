@@ -1,0 +1,5 @@
+1. Preuzimanje studentskog CV-a u PDF formatu na početnoj stranici.
+2. Otvaranje i zatvaranje primjera uz svaku vježbu pomoću details i summary.
+3. Lista zadataka na stranici Bilješke s poljima za označavanje urađenih zadataka.
+4. Zbirka korisnih linkova za učenje i provjeru koda na stranici Bilješke.
+5. Link za povratak na vrh u podnožju svake stranice.

@@ -1,0 +1,148 @@
+<!DOCTYPE html>
+<html lang="bs">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Početna | Bakir Šiljak</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header id="vrh">
+        <strong>Bakir Šiljak</strong>
+        <nav>
+            <a href="index.html" class="link aktivna" aria-current="page">Početna</a>
+            <a href="biljeske.html" class="link">Bilješke</a>
+            <a href="kontakt.html" class="link">Kontakt</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="uvod">
+            <div>
+                <h1>Zdravo, ja sam <span>Bakir Šiljak.</span></h1>
+                <p>Student sam i ovo je moj prvi portfolio za predmet Web programiranje.</p>
+                <p>Učim kako povezati HTML stranice i kako ih urediti pomoću CSS-a. Na vježbama iz programiranja radim zadatke u Pythonu.</p>
+                <p>Trenutno tražim male zadatke koje mogu sam riješiti i objasniti korak po korak.</p>
+                <div class="dugmad">
+                    <a class="dugme" href="#vjezbe">Moje vježbe</a>
+                    <a class="dugme cv" href="bakir-siljak-cv.pdf" download>Preuzmi CV</a>
+                </div>
+            </div>
+            <img src="slike/student.svg" alt="Mladić koji radi na laptopu">
+        </section>
+
+        <h2 id="vjezbe">Moje vježbe</h2>
+        <div class="galerija">
+            <article>
+                <img src="slike/karta.svg" alt="Karta svijeta">
+                <h3>Direktno do karte</h3>
+                <p>Kako otvoriti baš dio stranice na kojem je karta? U link dodajem <code>#karta</code> da posjetilac odmah dođe do nje.</p>
+                <details>
+                    <summary>Pogledaj primjer</summary>
+                    <a href="kontakt.html#karta">Pronađi Sarajevo na karti</a>
+                </details>
+            </article>
+
+            <article>
+                <img src="slike/ruksak.svg" alt="Crveni ruksak za izlet">
+                <h3>Spisak za izlet</h3>
+                <p>Vodu, hranu i jaknu mogu spakovati bilo kojim redom. Zato za ovaj spisak koristim nenumerisanu listu <code>ul</code>.</p>
+                <details>
+                    <summary>Pogledaj primjer</summary>
+                    <ul>
+                        <li>Voda</li>
+                        <li>Sendvič</li>
+                        <li>Jakna</li>
+                    </ul>
+                </details>
+            </article>
+
+            <article>
+                <img src="slike/kontroler.svg" alt="Kontroler za videoigre">
+                <h3>Najbolji rezultat</h3>
+                <p>Odigrao sam četiri partije. Kako pronaći rekord i saznati u kojoj sam ga partiji postigao?</p>
+                <details>
+                    <summary>Pogledaj primjer</summary>
+                    <code>rezultati = [120, 340, 210, 290]<br>rekord = max(rezultati)<br>partija = rezultati.index(rekord) + 1<br>print(rekord, partija)</code>
+                    <p>Rekord je <code>340</code> bodova, a postigao sam ga u <code>2</code>. partiji. Funkcija <code>index</code> broji od nule, zato dodajem 1.</p>
+                </details>
+            </article>
+
+            <article>
+                <img src="slike/lopta.svg" alt="Crno-bijela fudbalska lopta">
+                <h3>Forma ekipe</h3>
+                <p>Pobjeda nosi tri boda, a neriješeno jedan. Funkcijom <code>zip</code> uparujem date i primljene golove iz iste utakmice.</p>
+                <details>
+                    <summary>Pogledaj primjer</summary>
+                    <code>dati = [2, 1, 0, 3]<br>primljeni = [0, 1, 2, 1]<br>bodovi = 0<br><br>for d, p in zip(dati, primljeni):<br>&nbsp;&nbsp;&nbsp;&nbsp;if d &gt; p:<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;bodovi += 3<br>&nbsp;&nbsp;&nbsp;&nbsp;elif d == p:<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;bodovi += 1<br><br>print(bodovi)</code>
+                    <p>Dvije pobjede, jedan neriješen rezultat i jedan poraz daju <code>7</code> bodova.</p>
+                </details>
+            </article>
+
+            <article>
+                <img src="slike/slusalice.svg" alt="Slušalice s plavim detaljima">
+                <h3>Redoslijed pjesama</h3>
+                <p>Želim da se zna koja pjesma svira prva. Kad ubacim novu pjesmu na početak liste <code>ol</code>, preglednik sam promijeni sve brojeve.</p>
+                <details>
+                    <summary>Pogledaj primjer</summary>
+                    <ol>
+                        <li>Jutro</li>
+                        <li>Šetnja gradom</li>
+                        <li>Sumrak</li>
+                    </ol>
+                </details>
+            </article>
+
+            <article>
+                <img src="slike/knjiga.svg" alt="Zatvorena knjiga s plavim koricama">
+                <h3>Kada ću završiti knjigu?</h3>
+                <p>Knjiga ima 120 stranica. Iz dosadašnjeg tempa čitanja procjenjujem koliko mi još dana treba.</p>
+                <details>
+                    <summary>Pogledaj primjer</summary>
+                    <code>from math import ceil<br><br>dani = [8, 12, 5]<br>procitano = sum(dani)<br>prosjek = procitano / len(dani)<br><br>ostalo = 120 - procitano<br>print(ceil(ostalo / prosjek))</code>
+                    <p>Ostalo je 95 stranica, a prosjek je oko 8,3 dnevno. Funkcija <code>ceil</code> zaokružuje 11,4 naviše, pa mi treba još <code>12</code> dana.</p>
+                </details>
+            </article>
+        </div>
+
+        <h2>Šta trenutno učim</h2>
+        <table>
+            <caption>Predmeti i teme koje vježbam</caption>
+            <thead>
+                <tr>
+                    <th scope="col">Predmet</th>
+                    <th scope="col">Teme</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <th scope="row">Web programiranje</th>
+                    <td>HTML, forme i osnove CSS-a</td>
+                </tr>
+                <tr>
+                    <th scope="row">Programiranje 1</th>
+                    <td>Funkcije i liste u Pythonu</td>
+                </tr>
+                <tr>
+                    <th scope="row">Kompjuterski sistemi</th>
+                    <td>Memorija i logička kola</td>
+                </tr>
+                <tr>
+                    <th scope="row">Matematika</th>
+                    <td>Domena, limesi i neprekidnost</td>
+                </tr>
+            </tbody>
+        </table>
+    </main>
+
+    <footer>
+        <p>© 2026 Bakir Šiljak</p>
+        <a href="#vrh">Na vrh</a>
+        <a href="kontakt.html">Kontakt</a>
+        <p class="izvor">
+            Izvor ilustracija je <a href="https://www.svgrepo.com/collection/twemoji-emojis/">SVG Repo</a>
+            · Twemoji (Twitter i saradnici) · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>
+        </p>
+    </footer>
+</body>
+</html>
